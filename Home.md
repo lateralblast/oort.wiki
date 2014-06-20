@@ -74,3 +74,19 @@ http-user=Firstname.Lastname@company.com
 http-password=P@$$w0r]
 check-certificate=off
 ```
+
+Resources
+---------
+
+[Oracle firmware and patch resources](3.-Resources)
+
+Usage
+-----
+
+[Information on usage](1.-Usage)
+
+
+Examples
+--------
+
+[Examples of usage](2.-Examples)
